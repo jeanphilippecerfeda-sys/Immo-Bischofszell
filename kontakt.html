@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt – Immo Bischofszell GmbH</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .hours-row { display: flex; justify-content: space-between; padding: 0.75rem 0; border-bottom: 1px solid var(--border); font-size: 0.9rem; }
+    .hours-row:last-child { border-bottom: none; }
+    .hours-day { color: var(--text-mid); font-weight: 500; }
+    .hours-time { color: var(--text); }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">
+    <span class="nav-logo-main">Immo Bischofszell</span>
+    <span class="nav-logo-sub">GmbH · Nachhaltig in die Zukunft</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Startseite</a></li>
+    <li><a href="dienstleistungen.html">Dienstleistungen</a></li>
+    <li><a href="angebote.html">Angebote</a></li>
+    <li><a href="ueber-uns.html">Über uns</a></li>
+    <li><a href="kontakt.html" class="nav-contact">Kontakt</a></li>
+  </ul>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<section class="page-hero">
+  <span class="eyebrow">Wir sind für Sie da</span>
+  <h1>Kontakt</h1>
+</section>
+
+<section class="section">
+  <div class="contact-wrap">
+
+    <!-- LEFT: INFO -->
+    <div class="reveal">
+      <span class="eyebrow">Erreichbarkeit</span>
+      <h2>So erreichen Sie uns</h2>
+      <span class="rule"></span>
+
+      <div class="cinfo-block">
+        <div class="cinfo-icon">⌂</div>
+        <div>
+          <div class="cinfo-lbl">Büro</div>
+          <p>Fabrikstrasse 13<br>9220 Bischofszell</p>
+          <a href="https://www.google.com/maps/search/Fabrikstrasse+13+Bischofszell" target="_blank" rel="noopener" style="font-size:0.82rem;color:var(--green);margin-top:0.3rem;display:block;">Auf Karte anzeigen ↗</a>
+        </div>
+      </div>
+      <div class="cinfo-block">
+        <div class="cinfo-icon">☎</div>
+        <div>
+          <div class="cinfo-lbl">Telefon</div>
+          <a href="tel:+41714227770">071 422 77 70</a>
+          <p style="font-size:0.82rem;color:var(--text-soft);margin-top:0.2rem;">Mo – Fr, 08:00 – 17:30 Uhr</p>
+        </div>
+      </div>
+      <div class="cinfo-block">
+        <div class="cinfo-icon">@</div>
+        <div>
+          <div class="cinfo-lbl">E-Mail</div>
+          <a href="mailto:info@immo-bischofszell.ch">info@immo-bischofszell.ch</a>
+          <p style="font-size:0.82rem;color:var(--text-soft);margin-top:0.2rem;">Antwort innert 24 Stunden</p>
+        </div>
+      </div>
+
+      <div style="margin-top:2.5rem;">
+        <span class="eyebrow">Öffnungszeiten</span>
+        <div class="hours-row"><span class="hours-day">Montag – Donnerstag</span><span class="hours-time">08:00 – 17:30</span></div>
+        <div class="hours-row"><span class="hours-day">Freitag</span><span class="hours-time">08:00 – 17:00</span></div>
+        <div class="hours-row"><span class="hours-day">Samstag / Sonntag</span><span class="hours-time">Nach Vereinbarung</span></div>
+      </div>
+    </div>
+
+    <!-- RIGHT: FORM -->
+    <div class="form-card reveal d1">
+      <h3>Anfrage senden</h3>
+      <p>Füllen Sie das Formular aus – wir melden uns so schnell wie möglich bei Ihnen.</p>
+
+      <form id="kontakt-form" novalidate>
+        <div class="frow">
+          <div class="fgroup">
+            <label for="vorname">Vorname</label>
+            <input type="text" id="vorname" name="vorname" placeholder="Max" required>
+          </div>
+          <div class="fgroup">
+            <label for="nachname">Nachname</label>
+            <input type="text" id="nachname" name="nachname" placeholder="Muster" required>
+          </div>
+        </div>
+        <div class="fgroup">
+          <label for="email">E-Mail</label>
+          <input type="email" id="email" name="email" placeholder="max@beispiel.ch" required>
+        </div>
+        <div class="fgroup">
+          <label for="tel">Telefon (optional)</label>
+          <input type="tel" id="tel" name="tel" placeholder="079 123 45 67">
+        </div>
+        <div class="fgroup">
+          <label for="betreff">Ich interessiere mich für</label>
+          <select id="betreff" name="betreff">
+            <option value="">Bitte wählen …</option>
+            <option>3.5 Zimmer Attika Wohnung</option>
+            <option>4.5 Zimmer Standardwohnung</option>
+            <option>5.5 Zimmer Maisonette Wohnung</option>
+            <option>Besichtigung vereinbaren</option>
+            <option>Allgemeine Auskunft</option>
+            <option>Dokumentation anfordern</option>
+          </select>
+        </div>
+        <div class="fgroup">
+          <label for="nachricht">Ihre Nachricht</label>
+          <textarea id="nachricht" name="nachricht" rows="4" placeholder="Ihre Fragen oder Wünsche …"></textarea>
+        </div>
+        <div class="fgroup">
+          <label style="display:flex;align-items:flex-start;gap:0.6rem;font-size:0.8rem;text-transform:none;letter-spacing:0;color:var(--text-soft);cursor:pointer;">
+            <input type="checkbox" required style="margin-top:3px;accent-color:var(--green-dark);flex-shrink:0;">
+            Ich stimme der Verarbeitung meiner Daten gemäss Datenschutzerklärung zu.
+          </label>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Anfrage senden</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- MINI MAP -->
+<iframe
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2697.2!2d9.2600!3d47.4968!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x479ae5a0cccca5c5%3A0xe0a2dce23e1f83b4!2sFabrikstrasse+13%2C+9220+Bischofszell!5e0!3m2!1sde!2sch!4v1700000000000!5m2!1sde!2sch"
+  style="width:100%;height:300px;border:none;display:block;"
+  allowfullscreen loading="lazy"
+  referrerpolicy="no-referrer-when-downgrade"
+  title="Immo Bischofszell Büro"
+></iframe>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>Immo Bischofszell GmbH</h3>
+      <p>Nachhaltig in die Zukunft. Wir bewegen uns ruhig und diskret auf dem Immobilienmarkt.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <a href="index.html">Startseite</a>
+      <a href="dienstleistungen.html">Dienstleistungen</a>
+      <a href="angebote.html">Angebote</a>
+      <a href="ueber-uns.html">Über uns</a>
+      <a href="kontakt.html">Kontakt</a>
+    </div>
+    <div class="footer-col">
+      <h4>Kontakt</h4>
+      <p>Fabrikstrasse 13<br>9220 Bischofszell</p>
+      <a href="tel:+41714227770">071 422 77 70</a>
+      <a href="mailto:info@immo-bischofszell.ch">info@immo-bischofszell.ch</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Immo Bischofszell GmbH · Alle Rechte vorbehalten</span>
+    <span><a href="#">Datenschutz</a> · <a href="#">Impressum</a></span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

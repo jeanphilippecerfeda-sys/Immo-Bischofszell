@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lage & Anreise – Kradolf | Immo Bischofszell GmbH</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .transport-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.5px; background: var(--border); }
+    .transport-card { background: var(--white); padding: 2rem 1.8rem; }
+    .transport-card .icon { font-size: 1.6rem; margin-bottom: 0.8rem; display: block; }
+    .transport-card h4 { color: var(--green-dark); margin-bottom: 0.4rem; }
+    .transport-card p { font-size: 0.88rem; color: var(--text-mid); }
+    .poi-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 1.5rem; }
+    .poi { padding: 1.6rem 1.2rem; border: 1px solid var(--border); text-align: center; transition: border-color 0.2s; }
+    .poi:hover { border-color: var(--green-soft); }
+    .poi-icon { font-size: 1.4rem; margin-bottom: 0.7rem; display: block; }
+    .poi h4 { font-size: 0.92rem; color: var(--green-dark); margin-bottom: 0.3rem; }
+    .poi p { font-size: 0.8rem; color: var(--text-soft); }
+    @media (max-width: 768px) {
+      .transport-grid { grid-template-columns: 1fr; }
+      .poi-grid { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">
+    <span class="nav-logo-main">Immo Bischofszell</span>
+    <span class="nav-logo-sub">GmbH · Nachhaltig in die Zukunft</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Startseite</a></li>
+    <li><a href="dienstleistungen.html">Dienstleistungen</a></li>
+    <li><a href="angebote.html">Angebote</a></li>
+    <li><a href="ueber-uns.html">Über uns</a></li>
+    <li><a href="kontakt.html" class="nav-contact">Kontakt</a></li>
+  </ul>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<section class="page-hero">
+  <span class="eyebrow">Kradolf · Thurgau</span>
+  <h1>Lage & Anreise</h1>
+</section>
+
+<!-- MAP -->
+<div class="map-wrap">
+  <div class="map-panel">
+    <span class="eyebrow" style="color:var(--green-soft);">Standort</span>
+    <h3>Kradolf-Schönenberg</h3>
+    <p class="addr">Thurgau, Schweiz<br>Nahe Bischofszell &amp; Weinfelden</p>
+
+    <div class="dist-cat">Öffentlicher Verkehr</div>
+    <div class="dist-row"><span class="dist-place">Bahnhof Kradolf</span><span class="dist-val">5 Min.</span></div>
+    <div class="dist-row"><span class="dist-place">Bischofszell Nord</span><span class="dist-val">8 Min.</span></div>
+    <div class="dist-row"><span class="dist-place">Weinfelden</span><span class="dist-val">12 Min.</span></div>
+    <div class="dist-row"><span class="dist-place">St. Gallen</span><span class="dist-val">35 Min.</span></div>
+    <div class="dist-row"><span class="dist-place">Zürich HB</span><span class="dist-val">60 Min.</span></div>
+
+    <div class="dist-cat">Mit dem Auto</div>
+    <div class="dist-row"><span class="dist-place">Kreuzlingen</span><span class="dist-val">20 Min.</span></div>
+    <div class="dist-row"><span class="dist-place">Konstanz (D)</span><span class="dist-val">25 Min.</span></div>
+    <div class="dist-row"><span class="dist-place">Frauenfeld</span><span class="dist-val">22 Min.</span></div>
+
+    <div class="dist-cat">In der Umgebung</div>
+    <div class="dist-row"><span class="dist-place">Schule Kradolf</span><span class="dist-val">3 Min.</span></div>
+    <div class="dist-row"><span class="dist-place">Einkauf</span><span class="dist-val">5 Min.</span></div>
+    <div class="dist-row"><span class="dist-place">Arzt / Apotheke</span><span class="dist-val">6 Min.</span></div>
+
+    <a href="https://www.google.com/maps/dir/?api=1&destination=Kradolf-Sch%C3%B6nenberg,+Schweiz" target="_blank" rel="noopener" class="btn btn-primary btn-sm" style="margin-top:1.8rem;align-self:flex-start;">
+      Route in Google Maps ↗
+    </a>
+  </div>
+
+  <iframe
+    id="map-frame"
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d21591.2!2d9.2274!3d47.5148!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x479ae51b88888889%3A0xabcdef1234567890!2sKradolf-Sch%C3%B6nenberg!5e0!3m2!1sde!2sch!4v1700000000000!5m2!1sde!2sch"
+    allowfullscreen loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade"
+    title="Kradolf auf Google Maps"
+  ></iframe>
+</div>
+
+<!-- DIRECTIONS CTA -->
+<div style="background:var(--sand);padding:1.5rem 3.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;border-bottom:1px solid var(--border);">
+  <p style="margin:0;font-size:0.9rem;color:var(--text-mid);">
+    <strong style="color:var(--green-dark);">Standort Neubau:</strong> Kradolf-Schönenberg, Thurgau
+  </p>
+  <a href="https://www.google.com/maps/search/Kradolf+Sch%C3%B6nenberg+Schweiz" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+    In Google Maps öffnen ↗
+  </a>
+</div>
+
+<!-- TRANSPORT -->
+<section class="section section-sand">
+  <div class="sh reveal">
+    <span class="eyebrow">Anreise</span>
+    <h2>Gut erreichbar – auf jedem Weg</h2>
+    <span class="rule"></span>
+  </div>
+  <div class="transport-grid reveal">
+    <div class="transport-card">
+      <span class="icon">🚂</span>
+      <h4>Mit dem Zug</h4>
+      <p>Kradolf hat einen eigenen Bahnhof an der Linie Konstanz–St. Gallen. Direktverbindungen nach Weinfelden, Bischofszell und Kreuzlingen im Halbstundentakt.</p>
+    </div>
+    <div class="transport-card">
+      <span class="icon">🚗</span>
+      <h4>Mit dem Auto</h4>
+      <p>Über die Kantonsstrasse K14 direkt erreichbar. Autobahnanschluss A7 (Kreuzlingen–Frauenfeld) in ca. 15 Minuten. Ausreichend Parkplätze vorhanden.</p>
+    </div>
+    <div class="transport-card">
+      <span class="icon">🚲</span>
+      <h4>Mit dem Velo</h4>
+      <p>Das Thurtal-Velonetz verbindet Kradolf mit den umliegenden Gemeinden. Flache Velowege entlang der Thur direkt vor der Haustür.</p>
+    </div>
+  </div>
+</section>
+
+<!-- POI -->
+<section class="section">
+  <div class="sh center reveal">
+    <span class="eyebrow">Die Region</span>
+    <h2>Leben im Thurgau</h2>
+    <span class="rule center"></span>
+    <p>Kradolf bietet alles was man für den Alltag braucht – ruhig gelegen und trotzdem bestens angebunden.</p>
+  </div>
+  <div class="poi-grid reveal">
+    <div class="poi">
+      <span class="poi-icon">🌿</span>
+      <h4>Natur & Freizeit</h4>
+      <p>Thur-Wanderweg, Obstgärten, Naturschutzgebiete direkt erreichbar</p>
+    </div>
+    <div class="poi">
+      <span class="poi-icon">🏫</span>
+      <h4>Schule</h4>
+      <p>Kindergarten und Primarschule Kradolf fussläufig erreichbar</p>
+    </div>
+    <div class="poi">
+      <span class="poi-icon">🛒</span>
+      <h4>Einkaufen</h4>
+      <p>Bäckerei, Metzgerei, Detailhandel – täglicher Bedarf gedeckt</p>
+    </div>
+    <div class="poi">
+      <span class="poi-icon">🏥</span>
+      <h4>Gesundheit</h4>
+      <p>Arztpraxis, Apotheke, Spital Bischofszell in wenigen Minuten</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>Immo Bischofszell GmbH</h3>
+      <p>Nachhaltig in die Zukunft. Wir bewegen uns ruhig und diskret auf dem Immobilienmarkt.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <a href="index.html">Startseite</a>
+      <a href="dienstleistungen.html">Dienstleistungen</a>
+      <a href="angebote.html">Angebote</a>
+      <a href="ueber-uns.html">Über uns</a>
+      <a href="kontakt.html">Kontakt</a>
+    </div>
+    <div class="footer-col">
+      <h4>Kontakt</h4>
+      <p>Fabrikstrasse 13<br>9220 Bischofszell</p>
+      <a href="tel:+41714227770">071 422 77 70</a>
+      <a href="mailto:info@immo-bischofszell.ch">info@immo-bischofszell.ch</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Immo Bischofszell GmbH · Alle Rechte vorbehalten</span>
+    <span><a href="#">Datenschutz</a> · <a href="#">Impressum</a></span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Über uns – Immo Bischofszell GmbH</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .value-strip { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.5px; background: var(--border); }
+    .value-card { background: var(--white); padding: 2rem 1.8rem; position: relative; overflow: hidden; }
+    .value-card::before { content: attr(data-num); position: absolute; right: 1rem; top: 0.5rem; font-family: 'Playfair Display', serif; font-size: 5rem; color: var(--sand-dark); line-height: 1; font-weight: 400; pointer-events: none; }
+    .value-card h4 { color: var(--green-dark); margin-bottom: 0.5rem; font-size: 1.05rem; }
+    .value-card p { font-size: 0.88rem; color: var(--text-mid); }
+    .quote-card { padding: 2rem; border: 1px solid var(--border); position: relative; }
+    .quote-card::before { content: '"'; font-family: 'Playfair Display', serif; font-size: 4rem; color: var(--stone); line-height: 0.8; display: block; margin-bottom: 0.5rem; }
+    .quote-card blockquote { font-size: 0.97rem; color: var(--text-mid); font-style: italic; margin-bottom: 1rem; line-height: 1.7; }
+    .quote-author { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--green); }
+    @media (max-width: 700px) {
+      .value-strip { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">
+    <span class="nav-logo-main">Immo Bischofszell</span>
+    <span class="nav-logo-sub">GmbH · Nachhaltig in die Zukunft</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Startseite</a></li>
+    <li><a href="dienstleistungen.html">Dienstleistungen</a></li>
+    <li><a href="angebote.html">Angebote</a></li>
+    <li><a href="ueber-uns.html">Über uns</a></li>
+    <li><a href="kontakt.html" class="nav-contact">Kontakt</a></li>
+  </ul>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<section class="page-hero">
+  <span class="eyebrow">Immo Bischofszell GmbH</span>
+  <h1>Über uns</h1>
+</section>
+
+<!-- INTRO -->
+<section class="section">
+  <div class="grid-2">
+    <div class="reveal">
+      <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=800&q=80"
+        alt="Team Immo Bischofszell" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block;" loading="lazy">
+    </div>
+    <div class="reveal d1">
+      <span class="eyebrow">Wer wir sind</span>
+      <h2>Ruhig und diskret auf dem Immobilienmarkt</h2>
+      <span class="rule"></span>
+      <p style="color:var(--text-mid);margin-bottom:1rem;">
+        Wir bewegen uns ruhig und diskret auf dem Immobilienmarkt. Unsere fundierten Marktkenntnisse und das weitläufige Netzwerk an Partnern macht es möglich, unsere Kunden optimal zu beraten und zu betreuen.
+      </p>
+      <p style="color:var(--text-mid);margin-bottom:1rem;">
+        Wir vermitteln Bauland, Mehrfamilien- und Geschäftshäuser sowie Wohnungen und Garagenplätze. Wir bauen für Sie Ihre Traumimmobilie.
+      </p>
+      <p style="color:var(--text-mid);margin-bottom:2rem;font-style:italic;border-left:2px solid var(--stone);padding-left:1rem;">
+        Lehnen Sie sich zurück und geniessen Sie Ihr Bauvorhaben mit uns.
+      </p>
+
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--border);">
+        <div style="padding:1.3rem;text-align:center;border-right:1px solid var(--border);">
+          <div style="font-family:'Playfair Display',serif;font-size:2rem;color:var(--green-dark);line-height:1;" data-target="17" data-suffix="+">17+</div>
+          <div style="font-size:0.68rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-soft);margin-top:0.3rem;">Jahre</div>
+        </div>
+        <div style="padding:1.3rem;text-align:center;border-right:1px solid var(--border);">
+          <div style="font-family:'Playfair Display',serif;font-size:2rem;color:var(--green-dark);line-height:1;" data-target="120" data-suffix="+">120+</div>
+          <div style="font-size:0.68rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-soft);margin-top:0.3rem;">Objekte</div>
+        </div>
+        <div style="padding:1.3rem;text-align:center;">
+          <div style="font-family:'Playfair Display',serif;font-size:2rem;color:var(--green-dark);line-height:1;">TG</div>
+          <div style="font-size:0.68rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-soft);margin-top:0.3rem;">Region</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT DETAIL -->
+<section class="section section-sand">
+  <div class="grid-2">
+    <div class="reveal">
+      <span class="eyebrow">Unsere Adresse</span>
+      <h2>So finden Sie uns</h2>
+      <span class="rule"></span>
+      <div class="cinfo-block" style="border-bottom:1px solid var(--border);padding:1.2rem 0;display:flex;gap:1rem;">
+        <div class="cinfo-icon">⌂</div>
+        <div>
+          <div class="cinfo-lbl">Büro</div>
+          <p style="margin:0;font-size:0.97rem;color:var(--text);">Fabrikstrasse 13<br>9220 Bischofszell</p>
+        </div>
+      </div>
+      <div class="cinfo-block" style="border-bottom:1px solid var(--border);padding:1.2rem 0;display:flex;gap:1rem;">
+        <div class="cinfo-icon">☎</div>
+        <div>
+          <div class="cinfo-lbl">Telefon</div>
+          <a href="tel:+41714227770" style="font-size:0.97rem;color:var(--text);text-decoration:none;">071 422 77 70</a>
+        </div>
+      </div>
+      <div style="padding:1.2rem 0;display:flex;gap:1rem;">
+        <div class="cinfo-icon">@</div>
+        <div>
+          <div class="cinfo-lbl">E-Mail</div>
+          <a href="mailto:info@immo-bischofszell.ch" style="font-size:0.97rem;color:var(--text);text-decoration:none;">info@immo-bischofszell.ch</a>
+        </div>
+      </div>
+      <a href="kontakt.html" class="btn btn-primary" style="margin-top:1rem;">Kontakt aufnehmen</a>
+    </div>
+    <div class="reveal d1">
+      <span class="eyebrow">Unsere Werte</span>
+      <h2>Was uns ausmacht</h2>
+      <span class="rule"></span>
+      <div class="value-strip" style="gap:0;border:none;">
+        <div class="value-card" data-num="01" style="border-bottom:1px solid var(--border);">
+          <h4>Vertrauen</h4>
+          <p>Wir handeln stets im Interesse unserer Kunden und pflegen langfristige Beziehungen.</p>
+        </div>
+        <div class="value-card" data-num="02" style="border-bottom:1px solid var(--border);">
+          <h4>Qualität</h4>
+          <p>Jedes Projekt mit höchster Sorgfalt – kompromisslos in jedem Detail.</p>
+        </div>
+        <div class="value-card" data-num="03">
+          <h4>Nachhaltigkeit</h4>
+          <p>Wir bauen für die Zukunft: energieeffizient, ressourcenschonend, zeitlos.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section section-dark">
+  <div class="sh reveal">
+    <span class="eyebrow" style="color:var(--stone);">Referenzen</span>
+    <h2 style="color:#fff;">Was unsere Kunden sagen</h2>
+    <span class="rule"></span>
+  </div>
+  <div class="grid-3 reveal">
+    <div class="quote-card">
+      <blockquote>Die Zusammenarbeit war von Anfang bis Ende professionell und persönlich. Wir fühlen uns bei Immo Bischofszell wirklich gut aufgehoben.</blockquote>
+      <div class="quote-author">Familie Müller · Käuferin 2023</div>
+    </div>
+    <div class="quote-card">
+      <blockquote>Diskret, kompetent und immer erreichbar. Ich kann Immo Bischofszell wärmstens weiterempfehlen.</blockquote>
+      <div class="quote-author">Thomas K. · Verkäufer 2022</div>
+    </div>
+    <div class="quote-card">
+      <blockquote>Die Marktkenntnisse und das Netzwerk sind beeindruckend. Innerhalb kurzer Zeit haben wir unsere Traumwohnung gefunden.</blockquote>
+      <div class="quote-author">Sandra & Urs B. · Käufer 2024</div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-band reveal">
+  <span class="eyebrow">Lernen Sie uns kennen</span>
+  <h2>Persönliches Gespräch vereinbaren</h2>
+  <p>Wir freuen uns auf ein unverbindliches Gespräch – persönlich, telefonisch oder per E-Mail.</p>
+  <a href="kontakt.html" class="btn btn-primary">Kontakt aufnehmen</a>
+</div>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>Immo Bischofszell GmbH</h3>
+      <p>Nachhaltig in die Zukunft. Wir bewegen uns ruhig und diskret auf dem Immobilienmarkt.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <a href="index.html">Startseite</a>
+      <a href="dienstleistungen.html">Dienstleistungen</a>
+      <a href="angebote.html">Angebote</a>
+      <a href="ueber-uns.html">Über uns</a>
+      <a href="kontakt.html">Kontakt</a>
+    </div>
+    <div class="footer-col">
+      <h4>Kontakt</h4>
+      <p>Fabrikstrasse 13<br>9220 Bischofszell</p>
+      <a href="tel:+41714227770">071 422 77 70</a>
+      <a href="mailto:info@immo-bischofszell.ch">info@immo-bischofszell.ch</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Immo Bischofszell GmbH · Alle Rechte vorbehalten</span>
+    <span><a href="#">Datenschutz</a> · <a href="#">Impressum</a></span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
